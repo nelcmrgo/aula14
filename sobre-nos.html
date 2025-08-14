@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - Nel Eletrônicos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/7390/7390511.png">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #e6edf3;
+            overflow-x: hidden;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #6366f1;
+            transition: width 0.3s ease-in-out;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .media-container {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
+            transition: transform 0.3s ease;
+        }
+        .media-container:hover {
+            transform: translateY(-10px);
+        }
+        .gradient-bg {
+            background-image: radial-gradient(at 50% 10%, rgba(29, 78, 216, 0.2), transparent 70%);
+        }
+        .fade-in {
+            opacity: 0;
+            animation: fadeIn 1s forwards;
+        }
+        .slide-in-left {
+            opacity: 0;
+            animation: slideInLeft 1s forwards;
+        }
+        .slide-in-right {
+            opacity: 0;
+            animation: slideInRight 1s forwards;
+        }
+    </style>
+</head>
+<body class="gradient-bg">
+
+    <!-- Cabeçalho (Header) Fixo -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gray-900 bg-opacity-80 backdrop-blur-sm shadow-lg p-4 flex justify-between items-center transition-all duration-300 ease-in-out">
+        <div class="flex items-center space-x-4">
+            <!-- Logo e Título da Loja -->
+            <img src="https://cdn-icons-png.flaticon.com/128/7390/7390511.png" alt="Logo da Nel Eletrônicos" class="h-10 w-10">
+            <h1 class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-600">Nel Eletrônicos</h1>
+        </div>
+
+        <!-- Menu de Navegação -->
+        <nav>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Home</a></li>
+                <li><a href="produtos.html" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Produtos</a></li>
+                <!-- AQUI: O link "Sobre Nós" está ativo nesta página -->
+                <li><a href="sobre-nos.html" class="nav-link font-medium text-white after:w-full">Sobre Nós</a></li>
+                <li><a href="#" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal - Seção Sobre Nós -->
+    <main class="pt-24 px-4 sm:px-8 lg:px-16 pb-12 max-w-7xl mx-auto">
+        <h2 class="text-5xl font-extrabold text-center mb-12 fade-in" style="animation-delay: 0.2s;">Nossa História e Missão</h2>
+        
+        <!-- Seção 1: Nossa História -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mb-16">
+            <div class="slide-in-left" style="animation-delay: 0.5s;">
+                <h3 class="text-4xl font-bold mb-4">Desde o Início</h3>
+                <p class="text-lg text-gray-400">
+                    A Nel Eletrônicos nasceu da paixão por tecnologia e do desejo de levar inovação para o dia a dia das pessoas. Fundada em 2010, nossa jornada começou em uma pequena garagem, com a montagem de computadores de alto desempenho para amigos e familiares. Desde então, crescemos, mas mantivemos a mesma dedicação e atenção aos detalhes em cada produto que oferecemos.
+                </p>
+            </div>
+            <!-- Comentário para o desenvolvedor: Espaço para uma imagem ou vídeo sobre a história da loja -->
+            <div class="media-container slide-in-right" style="animation-delay: 0.8s;">
+                <img src="https://st4.depositphotos.com/1003924/22680/i/450/depositphotos_226808220-stock-photo-programmer-working-software-company-office.jpg" alt="História da Loja" class="w-full h-auto rounded-3xl">
+            </div>
+        </section>
+
+        <!-- Seção 2: Nossa Missão -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mb-16">
+            <!-- Comentário para o desenvolvedor: Espaço para uma imagem ou vídeo sobre a missão da loja -->
+            <div class="media-container slide-in-left" style="animation-delay: 0.5s;">
+                <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg" alt="Missão da Loja" class="w-full h-auto rounded-3xl">
+            </div>
+            <div class="slide-in-right" style="animation-delay: 0.8s;">
+                <h3 class="text-4xl font-bold mb-4">Nossa Missão</h3>
+                <p class="text-lg text-gray-400">
+                    Nossa missão é ser a ponte entre você e a tecnologia do futuro. Oferecemos produtos de ponta, suporte técnico de excelência e uma experiência de compra que vai além de uma simples transação. Acreditamos que a tecnologia deve ser acessível, confiável e capaz de transformar vidas, e trabalhamos incansavelmente para que isso se torne realidade para todos os nossos clientes.
+                </p>
+            </div>
+        </section>
+
+        <!-- Seção 3: Equipe -->
+        <section class="text-center mb-16">
+            <h3 class="text-4xl font-bold mb-8 fade-in" style="animation-delay: 1s;">Conheça Nossa Equipe</h3>
+            <!-- Comentário para o desenvolvedor: Espaço para imagens e informações da equipe -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-800 p-6 rounded-3xl media-container fade-in" style="animation-delay: 1.2s;">
+                    <img src="https://placehold.co/200x200/2f3a4b/a0aec0?text=MEMBRO+1" alt="Membro da Equipe 1" class="w-32 h-32 mx-auto rounded-full mb-4 object-cover">
+                    <h4 class="text-2xl font-bold">Manoel de Camargo</h4>
+                    <p class="text-md text-gray-400">Fundador & CEO</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="py-8 px-4 sm:px-8 lg:px-16 mt-12 bg-gray-900 text-center">
+        <p class="text-gray-400 text-sm">&copy; 2024 Nel Eletrônicos. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- JavaScript para efeitos interativos -->
+    <script>
+        // Efeito de rolagem para animar o cabeçalho
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.remove('py-4');
+                header.classList.add('py-2');
+            } else {
+                header.classList.remove('py-2');
+                header.classList.add('py-4');
+            }
+        });
+    </script>
+</body>
+</html>

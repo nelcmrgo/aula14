@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nel Eletrônicos - Seu Futuro em Tecnologia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/7390/7390511.png">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117;
+            color: #e6edf3;
+            overflow-x: hidden;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #6366f1;
+            transition: width 0.3s ease-in-out;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .media-container {
+            border-radius: 1.5rem;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
+            transition: transform 0.3s ease;
+        }
+        .media-container:hover {
+            transform: translateY(-10px);
+        }
+        .gradient-bg {
+            background-image: radial-gradient(at 50% 10%, rgba(29, 78, 216, 0.2), transparent 70%);
+        }
+    </style>
+</head>
+<body class="gradient-bg">
+
+    <!-- Cabeçalho (Header) Fixo -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gray-900 bg-opacity-80 backdrop-blur-sm shadow-lg p-4 flex justify-between items-center transition-all duration-300 ease-in-out">
+        <div class="flex items-center space-x-4">
+            <!-- Logo e Título da Loja -->
+            <img src="https://cdn-icons-png.flaticon.com/128/7390/7390511.png" alt="Logo da Nel Eletrônicos" class="h-10 w-10">
+            <h1 class="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-600">Nel Eletrônicos</h1>
+        </div>
+
+        <!-- Menu de Navegação -->
+        <nav>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Home</a></li>
+                <li><a href="produtos.html" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Produtos</a></li>
+                <!-- AQUI: O link "Sobre Nós" já está direcionando para a página "sobre-nos.html" -->
+                <li><a href="sobre-nos.html" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Sobre Nós</a></li>
+                <li><a href="#" class="nav-link font-medium text-gray-300 hover:text-white transition-colors duration-300">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Principal (Hero Section) -->
+    <main class="pt-24 px-4 sm:px-8 lg:px-16 pb-12 min-h-screen flex flex-col items-center justify-center text-center">
+        <h2 class="text-6xl sm:text-7xl lg:text-8xl font-extrabold leading-tight animate-fade-in-up" style="animation-duration: 1s;">
+            Explore o <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-500">Futuro</span>
+            <br>da Tecnologia
+        </h2>
+        <p class="mt-6 text-xl sm:text-2xl text-gray-400 max-w-3xl animate-fade-in-up" style="animation-delay: 0.5s; animation-duration: 1s;">
+            A Nel Eletrônicos oferece os mais modernos computadores e acessórios para a sua vida e trabalho.
+        </p>
+        <a href="produtos.html" class="mt-10 px-8 py-4 text-lg font-bold text-white bg-gradient-to-r from-blue-500 to-purple-500 rounded-full shadow-lg hover:from-blue-600 hover:to-purple-600 transition-all duration-300 ease-in-out transform hover:scale-105">
+            Ver Produtos
+        </a>
+    </main>
+
+    <!-- Seção de Destaques de Produtos -->
+    <section class="py-16 px-4 sm:px-8 lg:px-16">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-4xl sm:text-5xl font-bold text-center mb-12">Nossos Destaques</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="bg-gray-800 p-6 rounded-3xl media-container flex flex-col items-center text-center">
+                    <img src="https://images.tcdn.com.br/img/img_prod/15959/computador_gamer_intel_core_i5_12400f_16gb_3200mhz_rgb_ssd_nvme_480gb_placa_de_video_rtx_4060_8gb_fo_20035_1_c6224943d82bb67ec5eef9f1a0468d4c.jpeg" alt="Computador de Mesa" class="w-full h-auto rounded-xl mb-4">
+                    <h4 class="text-2xl font-bold">Computador Gamer Ultra</h4>
+                    <p class="mt-2 text-gray-400">Desempenho máximo para os seus jogos favoritos.</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-3xl media-container flex flex-col items-center text-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsk-9WOtGY46P_hfQGvUGAvZhMtu50zBCjgw&s" alt="Notebook Ultrabook" class="w-full h-auto rounded-xl mb-4">
+                    <h4 class="text-2xl font-bold">Notebook Slim Pro</h4>
+                    <p class="mt-2 text-gray-400">Design elegante e portátil para produtividade.</p>
+                </div>
+                <div class="bg-gray-800 p-6 rounded-3xl media-container flex flex-col items-center text-center">
+                    <img src="https://static.mundomax.com.br/produtos/74347/550/1.webp" alt="Periféricos" class="w-full h-auto rounded-xl mb-4">
+                    <h4 class="text-2xl font-bold">Periféricos de Alto Nível</h4>
+                    <p class="mt-2 text-gray-400">Melhore sua experiência com acessórios de ponta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Vídeo Promocional -->
+    <section class="py-16 px-4 sm:px-8 lg:px-16">
+        <div class="max-w-7xl mx-auto text-center">
+            <h3 class="text-4xl sm:text-5xl font-bold mb-8">Conheça Nossos Produtos em Ação</h3>
+            <div class="media-container w-full aspect-video">
+                <iframe 
+                    class="w-full h-full rounded-2xl" 
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="py-8 px-4 sm:px-8 lg:px-16 bg-gray-900 text-center">
+        <p class="text-gray-400 text-sm">&copy; 2024 Nel Eletrônicos. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- JavaScript para efeitos interativos -->
+    <script>
+        // Efeito de rolagem para animar o cabeçalho
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.remove('py-4');
+                header.classList.add('py-2');
+            } else {
+                header.classList.remove('py-2');
+                header.classList.add('py-4');
+            }
+        });
+    </script>
+</body>
+</html>
